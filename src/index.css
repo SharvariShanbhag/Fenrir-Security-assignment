@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+
+@layer base {
+  html {
+    overflow-y: scroll; 
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: 16px; 
+  }
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0E0E0E;
+    color: white;
+    transition: background-color 0.3s ease;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+  }
+
+  .mesh-container {
+  background-color: #080C10; 
+  position: relative;
+  overflow: hidden;
+}
+
+.mesh-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.04;
+  pointer-events: none;
+  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+  z-index: 1;
+}
+.mesh-container::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+  opacity: 0.05;
+  pointer-events: none;
+  z-index: 1;
+}
+
+}
